@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": ".NET Launch (MyConsoleApp)",
+      "type": "coreclr",
+      "request": "launch",
+      "program": "${workspaceFolder}/MyConsoleApp/bin/Debug/net9.0/MyConsoleApp.dll",
+      "cwd": "${workspaceFolder}/MyConsoleApp",
+      "console": "internalConsole",
+      "stopAtEntry": false
+    }
+  ]
+}
